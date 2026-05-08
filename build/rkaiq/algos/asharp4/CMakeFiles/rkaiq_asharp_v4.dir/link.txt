@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_asharp_v4.a  CMakeFiles/rkaiq_asharp_v4.dir/rk_aiq_asharp_algo_itf_v4.cpp.o CMakeFiles/rkaiq_asharp_v4.dir/rk_aiq_asharp_algo_sharp_v4.cpp.o CMakeFiles/rkaiq_asharp_v4.dir/rk_aiq_asharp_algo_v4.cpp.o CMakeFiles/rkaiq_asharp_v4.dir/rk_aiq_uapi_asharp_int_v4.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_asharp_v4.a

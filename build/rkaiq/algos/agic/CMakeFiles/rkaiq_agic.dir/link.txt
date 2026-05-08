@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_agic.a  CMakeFiles/rkaiq_agic.dir/rk_aiq_algo_agic_itf.cpp.o CMakeFiles/rkaiq_agic.dir/rk_aiq_uapi_agic_int.cpp.o CMakeFiles/rkaiq_agic.dir/rk_aiq_algo_agic_v2.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_agic.a

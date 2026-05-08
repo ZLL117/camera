@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_accm.a  CMakeFiles/rkaiq_accm.dir/rk_aiq_algo_accm_itf.cpp.o CMakeFiles/rkaiq_accm.dir/rk_aiq_accm_algo_com.cpp.o CMakeFiles/rkaiq_accm.dir/rk_aiq_uapi_accm_int.cpp.o CMakeFiles/rkaiq_accm.dir/rk_aiq_accm_algo_v1.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_accm.a

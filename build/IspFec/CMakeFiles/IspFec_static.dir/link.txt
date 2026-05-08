@@ -1,0 +1,2 @@
+/usr/bin/ar qc all_lib/Release/libIspFec_static.a  CMakeFiles/IspFec_static.dir/src/rk_ispfec.cpp.o CMakeFiles/IspFec_static.dir/src/RkIspFecHw.cpp.o CMakeFiles/IspFec_static.dir/src/RkIspFecHwMgr.cpp.o
+/usr/bin/ranlib all_lib/Release/libIspFec_static.a

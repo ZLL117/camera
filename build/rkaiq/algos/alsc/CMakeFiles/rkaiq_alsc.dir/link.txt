@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_alsc.a  CMakeFiles/rkaiq_alsc.dir/rk_aiq_algo_alsc_itf.cpp.o CMakeFiles/rkaiq_alsc.dir/rk_aiq_alsc_algo.cpp.o CMakeFiles/rkaiq_alsc.dir/rk_aiq_uapi_alsc_int.cpp.o CMakeFiles/rkaiq_alsc.dir/rk_aiq_alsc_convert_otp.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_alsc.a

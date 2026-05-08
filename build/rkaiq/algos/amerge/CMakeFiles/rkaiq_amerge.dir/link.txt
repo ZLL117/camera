@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_amerge.a  CMakeFiles/rkaiq_amerge.dir/rk_aiq_algo_amerge_itf.cpp.o CMakeFiles/rkaiq_amerge.dir/rk_aiq_uapi_amerge_int.cpp.o CMakeFiles/rkaiq_amerge.dir/rk_aiq_amerge_algo_v11.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_amerge.a

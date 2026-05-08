@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_aldch.a  CMakeFiles/rkaiq_aldch.dir/rk_aiq_uapi_aldch_int.cpp.o CMakeFiles/rkaiq_aldch.dir/rk_aiq_algo_aldch_itf.cpp.o CMakeFiles/rkaiq_aldch.dir/rk_aiq_ldch_generate_mesh.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_aldch.a

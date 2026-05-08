@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_adehaze.a  CMakeFiles/rkaiq_adehaze.dir/rk_aiq_algo_adehaze_itf.cpp.o CMakeFiles/rkaiq_adehaze.dir/rk_aiq_uapi_adehaze_int.cpp.o CMakeFiles/rkaiq_adehaze.dir/rk_aiq_adehaze_algo_v11_duo.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_adehaze.a

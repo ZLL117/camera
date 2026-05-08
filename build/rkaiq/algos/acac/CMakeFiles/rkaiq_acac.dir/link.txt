@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_acac.a  CMakeFiles/rkaiq_acac.dir/cac_adaptor.cpp.o CMakeFiles/rkaiq_acac.dir/rk_aiq_algo_acac_itf.cpp.o CMakeFiles/rkaiq_acac.dir/rk_aiq_uapi_acac_int.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_acac.a

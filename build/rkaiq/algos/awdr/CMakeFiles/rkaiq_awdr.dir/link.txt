@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_awdr.a  CMakeFiles/rkaiq_awdr.dir/rk_aiq_algo_awdr_itf.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_awdr.a

@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_abayer2dnr_v2.a  CMakeFiles/rkaiq_abayer2dnr_v2.dir/rk_aiq_abayer2dnr_algo_itf_v2.cpp.o CMakeFiles/rkaiq_abayer2dnr_v2.dir/rk_aiq_abayer2dnr_algo_bayernr_v2.cpp.o CMakeFiles/rkaiq_abayer2dnr_v2.dir/rk_aiq_abayer2dnr_algo_v2.cpp.o CMakeFiles/rkaiq_abayer2dnr_v2.dir/rk_aiq_uapi_abayer2dnr_int_v2.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_abayer2dnr_v2.a

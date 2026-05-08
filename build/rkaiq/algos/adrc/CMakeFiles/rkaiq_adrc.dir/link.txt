@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_adrc.a  CMakeFiles/rkaiq_adrc.dir/rk_aiq_algo_adrc_itf.cpp.o CMakeFiles/rkaiq_adrc.dir/rk_aiq_uapi_adrc_int.cpp.o CMakeFiles/rkaiq_adrc.dir/rk_aiq_adrc_algo_v11.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_adrc.a

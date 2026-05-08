@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_aie.a  CMakeFiles/rkaiq_aie.dir/rk_aiq_algo_aie_itf.cpp.o CMakeFiles/rkaiq_aie.dir/rk_aiq_algo_aie_int.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_aie.a

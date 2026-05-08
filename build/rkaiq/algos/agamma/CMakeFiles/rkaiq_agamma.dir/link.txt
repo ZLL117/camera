@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../all_lib/Release/librkaiq_agamma.a  CMakeFiles/rkaiq_agamma.dir/rk_aiq_algo_agamma_itf.cpp.o CMakeFiles/rkaiq_agamma.dir/rk_aiq_uapi_agamma_int.cpp.o CMakeFiles/rkaiq_agamma.dir/rk_aiq_agamma_algo_v11.cpp.o
+/usr/bin/ranlib ../../all_lib/Release/librkaiq_agamma.a
